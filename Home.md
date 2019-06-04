@@ -18,5 +18,6 @@ If you are the part of the udemy courses this is how you can help:
 
 * Well, actually practicing creating a package is a separate skill to learn
 * Be ready to write your own package
+* Better understand, learn by hands on practicing of the Data Science Concepts
 
 
