@@ -1,6 +1,8 @@
 # Step 1
 
-Fork this repository from the GitHub.com ![](https://github.com/vladdsm/myblog_attempt/blob/master/images/fork.PNG?raw=true)
+Fork this repository from the [GitHub](https://github.com/vzhomeexperiments/lazytrade)
+
+![](https://github.com/vladdsm/myblog_attempt/blob/master/images/fork.PNG?raw=true)
 
 # Step 2
 
